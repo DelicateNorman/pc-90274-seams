@@ -1,0 +1,6 @@
+alternate transfers matched 16288 230051
+matching seam trace 4 4 1177/16
+matching seam trace 4 6 356701/784
+matching seam trace 6 4 4715/16
+matching seam trace 6 6 6517507/1568
+damaged seam weights detected

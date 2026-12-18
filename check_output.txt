@@ -1,0 +1,7 @@
+states 16288 arcs 230051 scale 3136
+zero rows of power 24 3392
+maximum ratio times 10^8, rounded up 1494040510
+negative eigenvalue test determinant -81/313600
+strict comparison 151/500 fourth power cap 2/21 scale 12000
+strict comparison 121/400 fourth power cap 318299/3360000 scale 9600
+entropy per site below 0.32511 bits
